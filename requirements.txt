@@ -1,0 +1,14 @@
+clean-text
+unicode
+transformers[torch]
+gdown
+pandas
+datasets
+Flask==3.0.3
+Flask-Cors==4.0.1
+Werkzeug==3.0.3
+python-dotenv==1.0.0
+pandas==2.2.2
+pymongo==4.8.0
+Flask-PyMongo==2.3.0
+flask-swagger-ui
